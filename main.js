@@ -867,7 +867,7 @@ function setupCLI() {
 
 // ====================================================================================
 // TYPEWRITER EFFECT
-const txt = 'FULL-STACK AI ENGINEER | IT TECHNICIAN';
+const txt = 'PROGRAMMER | COMPUTER VISION ENGINEER | IT TECHNICIAN';
 const speed = 30;
 const sChars = "!@#$%^&*()_+-=[]{}|;:',.<>?/`~";
 let i = 0;
