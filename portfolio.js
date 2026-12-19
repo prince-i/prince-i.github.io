@@ -52,8 +52,8 @@ let portfolio = [
 	['Image/systems/batelec_drrmd.png', 'BATELEC II Disaster Risk Reduction & Management Department (DRRMD) Portal - Disaster Resilience', 'Web App (Programmer) / August 2026', 'web', ['php', 'mysql', 'javascript', 'ajax', 'materialize-css']],
 	['Image/systems/mis_ciatmp.png', 'BATELEC II MIS - Centralized IT Asset Tracking & Management Portal', 'Web App (Programmer) / September 2026', 'web', ['php', 'mysql', 'javascript', 'ajax', 'materialize-css']],
 	['Image/systems/command_center.png', 'BATELEC II - Command Center Dashboard', 'Web App (Programmer) / October 2026', 'web', ['php', 'mysql', 'javascript', 'ajax', 'materialize-css']],
-	['Image/systems/agenic_3d_office.png', 'AETHER 3D OFFICE with Agentic Employees using Gemma4 (Orchestrator) and  Ornith (Executor)', 'AI Program (Programmer) / December 2026', 'web', ['python', 'sqlite', 'flask', 'ollama', 'large language models']],
-	['Image/systems/yolo_tracking.png', 'PCA Object Tracker and Statistics Monitor using YOLO26', 'AI Program (Programmer) / December 2026', 'web', ['python', 'sqlite', 'tkinter', 'yolo26', 'pyInstaller']],
+	['Image/systems/agentic_3d_office.png', 'AETHER 3D OFFICE with Agentic Employees using Gemma4 (Orchestrator) and  Ornith (Executor)', 'AI Program (Programmer) / December 2026', 'web', ['python', 'sqlite', 'flask', 'ollama', 'large language models']],
+	['Image/systems/yolo_tracking.png', 'PCA-YOLO26-DETECTOR: Object Monitoring and Tracking with Basic Statistics using YOLO26', 'AI Program (Programmer) / December 2026', 'web', ['python', 'sqlite', 'tkinter', 'yolo26', 'pyInstaller']],
 ];
 
 
